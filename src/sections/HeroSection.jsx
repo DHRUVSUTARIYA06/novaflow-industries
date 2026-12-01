@@ -16,20 +16,20 @@ import {
 } from '../utils/animations'
 import { scrollToSection } from '../utils/scroll'
 
-export function HeroSection() {
+export function HeroSection({ pageRevealed = true }) {
   const reduceMotion = useReducedMotion()
 
   const handleAnchorScroll = (event, href) => {
     event.preventDefault()
     const headerHeight = document.querySelector('header')?.getBoundingClientRect().height
-    const offset = headerHeight ? Math.round(headerHeight) + 8 : 72
+    const offset = headerHeight ? Math.round(headerHeight) + 8 : 88
     scrollToSection(href, offset)
   }
 
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-novaflow-border/80 bg-gradient-to-b from-white via-novaflow-bg/85 to-novaflow-bg pt-8 pb-10 scroll-mt-20 sm:pt-12 sm:pb-12 lg:pt-14 lg:pb-14"
+      className="relative overflow-hidden border-b border-novaflow-border/80 bg-gradient-to-b from-white via-novaflow-bg/85 to-novaflow-bg pt-24 pb-10 scroll-mt-24 sm:pt-28 sm:pb-12 lg:pt-32 lg:pb-14"
     >
       {/* Subtle blueprint texture in soft blue backdrop */}
       <div
@@ -47,7 +47,7 @@ export function HeroSection() {
           <motion.div
             variants={staggerContainerVariant}
             initial={reduceMotion ? false : 'hidden'}
-            animate="visible"
+            animate={pageRevealed || reduceMotion ? 'visible' : 'hidden'}
             className="lg:col-span-6"
           >
             <motion.div variants={fadeUpVariant} custom={0}>
@@ -135,9 +135,13 @@ export function HeroSection() {
 
           {/* Right Column: Large Studio Tubing Visual + Integrated FlowPipe */}
           <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, delay: 0.14, ease: MOTION_EASE }}
+            initial={reduceMotion ? false : { opacity: 0, y: 20, scale: 0.985 }}
+            animate={
+              pageRevealed || reduceMotion
+                ? { opacity: 1, y: 0, scale: 1 }
+                : { opacity: 0, y: 20, scale: 0.985 }
+            }
+            transition={{ duration: 0.6, delay: 0.1, ease: MOTION_EASE }}
             className="lg:col-span-6"
           >
             <div className="relative overflow-hidden rounded-4xl border border-novaflow-border bg-white shadow-card-elevated">

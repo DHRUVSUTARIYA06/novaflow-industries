@@ -11,7 +11,7 @@ import {
   WhyNovaFlowSection,
 } from '../sections'
 
-export function HomePage() {
+export function HomePage({ pageRevealed = true }) {
   const [contactValues, setContactValues] = useState(INITIAL_CONTACT_FORM)
 
   const handleProductQuotePrefill = (product) => {
@@ -37,7 +37,7 @@ export function HomePage() {
 
   return (
     <>
-      <HeroSection />
+      <HeroSection pageRevealed={pageRevealed} />
 
       <FlowPipe
         variant="heroToProducts"
