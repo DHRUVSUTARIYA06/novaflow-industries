@@ -35,7 +35,7 @@ export function Footer() {
         aria-hidden="true"
       />
 
-      <Container className="relative z-10 pt-14 pb-24 sm:pt-16 sm:pb-24">
+      <Container className="relative z-10 pt-14 pb-6 sm:pt-16 sm:pb-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Column 1: Official NovaFlow Logo + Company Description */}
           <div className="lg:col-span-4">
@@ -197,6 +197,18 @@ export function Footer() {
           </div>
         </div>
       </Container>
+
+      {/* Architectural Full-Width NOVA FLOW Display Wordmark */}
+      <div
+        aria-hidden="true"
+        data-testid="footer-brand-watermark"
+        className="pointer-events-none relative mt-6 w-full select-none overflow-hidden px-3 pb-7 sm:mt-10 sm:pb-9"
+      >
+        <div className="absolute bottom-0 left-1/2 h-24 w-4/5 -translate-x-1/2 rounded-full bg-gradient-to-r from-novaflow-blue/20 via-novaflow-cyan/25 to-novaflow-blue/20 opacity-65 blur-3xl" />
+        <p className="relative mr-[-0.14em] whitespace-nowrap bg-gradient-to-t from-novaflow-cyan/55 via-blue-200/20 to-transparent bg-clip-text text-center font-display text-[11.2vw] font-black uppercase leading-none tracking-[0.14em] text-transparent">
+          NOVA FLOW
+        </p>
+      </div>
     </footer>
   )
 }
