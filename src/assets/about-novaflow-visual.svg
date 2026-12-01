@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="abtBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E7F2FD" />
+    </linearGradient>
+    <linearGradient id="abtNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082D68" />
+      <stop offset="100%" stop-color="#1769D2" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" rx="20" fill="url(#abtBg)" />
+
+  <!-- Blueprint reference grid -->
+  <g stroke="#1769D2" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="84" x2="640" y2="84" />
+    <line x1="0" y1="168" x2="640" y2="168" />
+    <line x1="0" y1="252" x2="640" y2="252" />
+    <line x1="0" y1="336" x2="640" y2="336" />
+    <line x1="128" y1="0" x2="128" y2="420" />
+    <line x1="256" y1="0" x2="256" y2="420" />
+    <line x1="384" y1="0" x2="384" y2="420" />
+    <line x1="512" y1="0" x2="512" y2="420" />
+  </g>
+
+  <!-- Placeholder tag -->
+  <rect x="28" y="26" width="234" height="28" rx="14" fill="#FFFFFF" stroke="#D7E4F2" />
+  <circle cx="44" cy="40" r="4" fill="#1769D2" />
+  <text x="56" y="44" fill="#082D68" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">
+    ABOUT VISUAL • PLACEHOLDER
+  </text>
+
+  <!-- Left: Clean White RO Tubing Coil -->
+  <ellipse cx="184" cy="316" rx="92" ry="18" fill="#082D68" fill-opacity="0.1" />
+  <g stroke-linecap="round">
+    <ellipse cx="198" cy="204" rx="76" ry="92" stroke="#CBD5E1" stroke-width="18" />
+    <ellipse cx="186" cy="204" rx="76" ry="92" stroke="#E2E8F0" stroke-width="18" />
+    <ellipse cx="174" cy="204" rx="76" ry="92" stroke="#FFFFFF" stroke-width="16" />
+    <ellipse cx="174" cy="204" rx="76" ry="92" stroke="#CBD5E1" stroke-width="1.5" />
+    <ellipse cx="174" cy="200" rx="73" ry="88" stroke="#FFFFFF" stroke-width="3.5" />
+  </g>
+
+  <!-- Center-Right: Clean Blue RO Tubing Coil -->
+  <ellipse cx="364" cy="322" rx="98" ry="19" fill="#082D68" fill-opacity="0.16" />
+  <g stroke-linecap="round">
+    <ellipse cx="378" cy="208" rx="80" ry="96" stroke="#082D68" stroke-width="20" />
+    <ellipse cx="364" cy="208" rx="80" ry="96" stroke="#114FA6" stroke-width="20" />
+    <ellipse cx="350" cy="208" rx="80" ry="96" stroke="#1769D2" stroke-width="18" />
+    <ellipse cx="350" cy="204" rx="76" ry="92" stroke="#52B8FF" stroke-width="3.5" stroke-opacity="0.75" />
+  </g>
+
+  <!-- Right: Filtration Manifold Block -->
+  <rect x="468" y="114" width="128" height="196" rx="22" fill="url(#abtNavy)" />
+  <rect x="484" y="132" width="96" height="160" rx="14" fill="none" stroke="#52B8FF" stroke-opacity="0.35" stroke-width="1.5" />
+  <circle cx="532" cy="186" r="24" fill="#051E47" stroke="#52B8FF" stroke-width="2.5" />
+  <path d="M 532 172 C 540 183, 542 190, 532 199 C 522 190, 524 183, 532 172 Z" fill="#52B8FF" />
+  <rect x="498" y="234" width="68" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.1" />
+  <text x="532" y="254" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">
+    RO SUPPLY
+  </text>
+
+  <!-- Connecting Blue & White Tubing Runs -->
+  <path d="M 350 304 C 414 306, 434 250, 468 250" stroke="#082D68" stroke-width="14" stroke-linecap="round" />
+  <path d="M 350 304 C 414 306, 434 250, 468 250" stroke="#1769D2" stroke-width="10" stroke-linecap="round" />
+  <path d="M 350 302 C 414 304, 434 248, 468 248" stroke="#52B8FF" stroke-width="2.5" stroke-linecap="round" />
+
+  <path d="M 184 296 C 234 334, 412 334, 468 186" stroke="#CBD5E1" stroke-width="12" stroke-linecap="round" />
+  <path d="M 184 296 C 234 334, 412 334, 468 186" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" />
+
+  <text x="320" y="384" text-anchor="middle" fill="#4C647E" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">
+    Company Visual Placeholder (Replace with Product or Facility Photo)
+  </text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bgWhiteQuarter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EBF3FC" />
+    </linearGradient>
+    <radialGradient id="shadowWhiteQuarter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#082D68" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#082D68" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="tubeWhiteQuarter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="360" fill="url(#bgWhiteQuarter)" />
+  <ellipse cx="236" cy="284" rx="142" ry="24" fill="url(#shadowWhiteQuarter)" />
+
+  <!-- Coiled 1/4 inch White RO Tube loops -->
+  <g stroke-linecap="round">
+    <ellipse cx="242" cy="170" rx="108" ry="86" stroke="#CBD5E1" stroke-width="17" />
+    <ellipse cx="232" cy="170" rx="108" ry="86" stroke="#E2E8F0" stroke-width="17" />
+    <ellipse cx="222" cy="170" rx="108" ry="86" stroke="#F8FAFC" stroke-width="16" />
+    <ellipse cx="212" cy="170" rx="108" ry="86" stroke="url(#tubeWhiteQuarter)" stroke-width="16" />
+    <ellipse cx="202" cy="170" rx="108" ry="86" stroke="#FFFFFF" stroke-width="14" />
+    <ellipse cx="202" cy="170" rx="108" ry="86" stroke="#CBD5E1" stroke-width="1.5" />
+    <ellipse cx="202" cy="167" rx="105" ry="83" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9" />
+  </g>
+
+  <!-- Cut tube tail & hollow cross-section (1/4 inch) -->
+  <path d="M 218 256 C 258 258, 294 252, 326 242" stroke="#CBD5E1" stroke-width="14" stroke-linecap="round" />
+  <path d="M 218 256 C 258 258, 294 252, 326 242" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" />
+  <circle cx="326" cy="242" r="7" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.5" />
+  <circle cx="326" cy="242" r="3.6" fill="#94A3B8" fill-opacity="0.55" />
+
+  <!-- Subtle corner placeholder tag -->
+  <rect x="20" y="20" width="150" height="26" rx="13" fill="#FFFFFF" stroke="#D7E4F2" />
+  <text x="95" y="37" text-anchor="middle" fill="#4C647E" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600">
+    1/4 INCH • WHITE
+  </text>
+</svg>

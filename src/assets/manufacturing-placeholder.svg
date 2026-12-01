@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="mfgBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E7F2FD" />
+    </linearGradient>
+    <linearGradient id="mfgNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082D68" />
+      <stop offset="100%" stop-color="#1769D2" />
+    </linearGradient>
+    <linearGradient id="mfgWater" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E3F3FF" />
+      <stop offset="50%" stop-color="#52B8FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#E3F3FF" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" rx="24" fill="url(#mfgBg)" />
+
+  <!-- Subtle architectural blueprint grid -->
+  <g stroke="#1769D2" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="84" x2="640" y2="84" />
+    <line x1="0" y1="168" x2="640" y2="168" />
+    <line x1="0" y1="252" x2="640" y2="252" />
+    <line x1="0" y1="336" x2="640" y2="336" />
+    <line x1="128" y1="0" x2="128" y2="420" />
+    <line x1="256" y1="0" x2="256" y2="420" />
+    <line x1="384" y1="0" x2="384" y2="420" />
+    <line x1="512" y1="0" x2="512" y2="420" />
+  </g>
+
+  <!-- Placeholder header tag -->
+  <rect x="28" y="26" width="246" height="28" rx="14" fill="#FFFFFF" stroke="#D7E4F2" />
+  <circle cx="44" cy="40" r="4" fill="#1769D2" />
+  <text x="56" y="44" fill="#082D68" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">
+    MANUFACTURING PLACEHOLDER
+  </text>
+
+  <!-- Factory base line -->
+  <line x1="36" y1="336" x2="604" y2="336" stroke="#082D68" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Stage 1: Resin Hopper & Extruder -->
+  <g>
+    <polygon points="62,136 126,136 112,188 76,188" fill="#FFFFFF" stroke="#082D68" stroke-width="2.5" stroke-linejoin="round" />
+    <rect x="52" y="188" width="128" height="70" rx="12" fill="url(#mfgNavy)" />
+    <rect x="68" y="204" width="60" height="36" rx="6" fill="#051E47" stroke="#52B8FF" stroke-opacity="0.45" />
+    <circle cx="154" cy="222" r="10" fill="#52B8FF" fill-opacity="0.25" stroke="#52B8FF" stroke-width="2" />
+    <!-- Extruder stand -->
+    <rect x="66" y="258" width="16" height="78" rx="4" fill="#082D68" fill-opacity="0.85" />
+    <rect x="150" y="258" width="16" height="78" rx="4" fill="#082D68" fill-opacity="0.85" />
+    <!-- Extrusion die head -->
+    <path d="M 180 212 L 204 218 L 204 234 L 180 240 Z" fill="#1769D2" stroke="#082D68" stroke-width="2" />
+  </g>
+
+  <!-- Stage 2: Cooling Trough -->
+  <g>
+    <rect x="236" y="198" width="174" height="58" rx="10" fill="#FFFFFF" stroke="#1769D2" stroke-width="2.5" />
+    <rect x="244" y="210" width="158" height="36" rx="6" fill="url(#mfgWater)" />
+    <rect x="256" y="256" width="14" height="80" rx="4" fill="#1769D2" fill-opacity="0.75" />
+    <rect x="376" y="256" width="14" height="80" rx="4" fill="#1769D2" fill-opacity="0.75" />
+  </g>
+
+  <!-- Stage 3: Precision Guide Rollers & Coiling Station -->
+  <g>
+    <rect x="448" y="252" width="136" height="84" rx="14" fill="#FFFFFF" stroke="#D7E4F2" stroke-width="2.5" />
+    <!-- Winding spool -->
+    <circle cx="516" cy="212" r="56" fill="#FFFFFF" stroke="#082D68" stroke-width="2.5" />
+    <circle cx="516" cy="212" r="44" fill="none" stroke="#1769D2" stroke-width="10" />
+    <circle cx="516" cy="212" r="34" fill="none" stroke="#52B8FF" stroke-width="2.5" stroke-opacity="0.75" />
+    <circle cx="516" cy="212" r="22" fill="#EBF3FC" stroke="#082D68" stroke-width="2" />
+    <circle cx="516" cy="212" r="8" fill="#082D68" />
+  </g>
+
+  <!-- Continuous extruded blue RO tube passing across the line -->
+  <path
+    d="M 204 226 L 434 226 C 452 226, 464 212, 472 212"
+    stroke="#082D68"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 204 226 L 434 226 C 452 226, 464 212, 472 212"
+    stroke="#1769D2"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 204 224 L 434 224 C 452 224, 464 210, 472 210"
+    stroke="#52B8FF"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Guide rollers -->
+  <circle cx="222" cy="226" r="7" fill="#FFFFFF" stroke="#082D68" stroke-width="2" />
+  <circle cx="426" cy="226" r="7" fill="#FFFFFF" stroke="#082D68" stroke-width="2" />
+
+  <!-- Bottom descriptive label -->
+  <text x="320" y="378" text-anchor="middle" fill="#4C647E" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">
+    RO Tubing Extrusion &amp; Coiling Visual (Replace with Factory Photo)
+  </text>
+</svg>

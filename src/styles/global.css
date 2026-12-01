@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nf-navy: #082D68;
+  --nf-blue: #1769D2;
+  --nf-cyan: #52B8FF;
+  --nf-bg: #F4F8FC;
+  --nf-white: #FFFFFF;
+  --nf-text: #10243A;
+  --nf-border: #D7E4F2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--nf-text);
+    background-color: var(--nf-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--nf-navy);
+    letter-spacing: -0.025em;
+  }
+
+  code,
+  pre,
+  .font-spec {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Custom precision scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #E8F0F8;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #8CB4E0;
+    border-radius: 9999px;
+    border: 2px solid #E8F0F8;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #1769D2;
+  }
+}
+
+@layer components {
+  .nf-blueprint-surface {
+    background-color: #F4F8FC;
+    background-image:
+      radial-gradient(ellipse at 78% 18%, rgba(82, 184, 255, 0.16), transparent 52%),
+      radial-gradient(ellipse at 12% 88%, rgba(23, 105, 210, 0.08), transparent 48%),
+      linear-gradient(to right, rgba(23, 105, 210, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(23, 105, 210, 0.055) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  }
+
+  .nf-panel {
+    background-color: #FFFFFF;
+    border: 1px solid #D7E4F2;
+    box-shadow: 0 10px 30px -12px rgba(8, 45, 104, 0.08), 0 2px 6px -1px rgba(8, 45, 104, 0.04);
+  }
+
+  .nf-glass-nav {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .nf-technical-divider {
+    height: 1px;
+    background: linear-gradient(90deg, rgba(23, 105, 210, 0), rgba(23, 105, 210, 0.25) 20%, rgba(82, 184, 255, 0.45) 50%, rgba(23, 105, 210, 0.25) 80%, rgba(23, 105, 210, 0));
+  }
+}
+
+/* SVG flow animation fallback for reduced-motion safety */
+@keyframes nf-dash-flow {
+  from {
+    stroke-dashoffset: 64;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.nf-pipe-stream {
+  animation: nf-dash-flow 2.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .nf-pipe-stream {
+    animation: none;
+  }
+}
